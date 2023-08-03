@@ -44,3 +44,10 @@
 1. [axios](https://github.com/code-polaris044/mavs-task/blob/main/frontend/src/plugins/axios.js#L9)
 
 
+## ログイン機能 (難しかった箇所)
+
+1. [ルーティング](https://github.com/code-polaris044/mavs-task/blob/main/backend/src/routes/auth/auth.router.js#L12)
+
+1. [vuexとログインとログアウトの判別](https://github.com/code-polaris044/mavs-task/blob/main/frontend/src/store/auth.js#L6)
+
+1. [axios](https://github.com/code-polaris044/mavs-task/blob/main/frontend/src/plugins/axios.js#L9)
