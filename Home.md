@@ -33,9 +33,9 @@
 
 1. メモ新規登録(編集)ページは、保存ボタンを押下すると一覧ページに遷移されます。
 
-1. vueのscoped(margin:8px)
+1. [vueのscoped(margin:8px)](https://github.com/code-polaris044/mavs-task/blob/main/frontend/src/components/newForm.vue#L83)
 
-## ユーザー登録機能
+## ユーザー登録機能 (難しかった箇所)
 
 1. 
 
