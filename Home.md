@@ -49,3 +49,16 @@
 1. [modelsへのデータの受け渡し](https://github.com/code-polaris044/mavs-task/blob/main/backend/src/routes/users/users.router.js#L22)
 
 1. [dbへの登録](https://github.com/code-polaris044/mavs-task/blob/main/backend/src/services/users/UserService.js#L22-L37)
+
+
+##  メモ追加機能(難しかった箇所)/一覧表示機能・編集機能について 
+
+1. [vue内でのaxios](https://github.com/code-polaris044/mavs-task/blob/main/frontend/src/components/newForm.vue#L55-L65)
+
+1. [トークン分解](https://github.com/code-polaris044/mavs-task/blob/main/backend/src/routes/articles/articles.router.js#L12-L33)
+
+1. [author_idのid](https://github.com/code-polaris044/mavs-task/blob/main/backend/src/services/articles/ArticleService.js#L10-L21)
+
+![スクリーンショット 2023-08-04 4 06 49](https://github.com/code-polaris044/mavs-task/assets/118881278/b0aa7ebc-ea55-46bc-a40c-fdb8a8e2888b)
+
+
