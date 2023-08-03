@@ -50,6 +50,9 @@
 
 1. [dbへの登録](https://github.com/code-polaris044/mavs-task/blob/main/backend/src/services/users/UserService.js#L22-L37)
 
+![スクリーンショット 2023-08-04 4 07 34](https://github.com/code-polaris044/mavs-task/assets/118881278/c09ec519-8c2f-4d12-9e8d-a909968fdc90)
+
+
 
 ##  メモ追加機能(難しかった箇所)/一覧表示機能・編集機能について 
 
