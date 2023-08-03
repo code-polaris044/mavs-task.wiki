@@ -66,4 +66,6 @@
 
 ![スクリーンショット 2023-08-04 4 06 49](https://github.com/code-polaris044/mavs-task/assets/118881278/b0aa7ebc-ea55-46bc-a40c-fdb8a8e2888b)
 
+## 良い点・反省点・改善点
 
+1. 一覧表示機能・編集機能は未着手
