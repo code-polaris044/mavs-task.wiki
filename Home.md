@@ -19,6 +19,8 @@
 ### 発表資料
 各画面仕様書をgithubのwikiを使用し記載
 
+実際に動かしながら説明して難しかったところを発表
+
 ## フロントエンド開発(こだわった箇所・難しかった箇所)
 
 1. デザインカンプはfigmaで制作: https://www.figma.com/file/NkbnHii7kfg5urEcL4E77L/%E7%94%BB%E9%9D%A2%E3%81%AE%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E5%88%B6%E4%BD%9C?type=design&node-id=6%3A4&mode=design&t=atSh1070izeg2p7P-1
