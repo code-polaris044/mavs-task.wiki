@@ -11,7 +11,7 @@
 
 [signin.vue](https://github.com/code-polaris044/mavs-task/blob/main/frontend/src/pages/signin.vue)
 
-ユーザー登録画面で登録したメールアドレスとパスワードをご入力いただくと、メモ一覧ページに遷移致します。
+ユーザー登録画面で登録したメールアドレスとパスワードをご入力いただくと、メモ一覧ページに遷移します。
 
 
 [gallery.vue](https://github.com/code-polaris044/mavs-task/blob/main/frontend/src/pages/gallery.vue)
