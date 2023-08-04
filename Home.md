@@ -1,5 +1,22 @@
 # ログイン機能付きメモアプリケーション
 
+## 各画面の仕様
+
+
+[signup.vue](https://github.com/code-polaris044/mavs-task/blob/main/frontend/src/pages/signup.vue)
+
+
+[signin.vue](https://github.com/code-polaris044/mavs-task/blob/main/frontend/src/pages/signin.vue)
+
+
+[gallery.vue](https://github.com/code-polaris044/mavs-task/blob/main/frontend/src/pages/gallery.vue)
+
+
+[newSingle.vue](https://github.com/code-polaris044/mavs-task/blob/main/frontend/src/pages/newSingle.vue)
+
+
+[single.vue](https://github.com/code-polaris044/mavs-task/blob/main/frontend/src/pages/single.vue)
+
 
 ## はじめに
 
