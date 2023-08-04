@@ -5,17 +5,32 @@
 
 [signup.vue](https://github.com/code-polaris044/mavs-task/blob/main/frontend/src/pages/signup.vue)
 
+ユーザー登録画面です。
+ユーザー名・メールアドレス・パスワード・確認用パスワードをご入力いただいて、新規登録ボタンを押下すると、ユーザー登録されログインページに遷移します。
+
 
 [signin.vue](https://github.com/code-polaris044/mavs-task/blob/main/frontend/src/pages/signin.vue)
+
+ユーザー登録画面で登録したメールアドレスとパスワードをご入力いただくと、メモ一覧ページに遷移致します。
 
 
 [gallery.vue](https://github.com/code-polaris044/mavs-task/blob/main/frontend/src/pages/gallery.vue)
 
+メモ一覧の画面です。
+メモ追加ボタンから、メモ新規登録画面に遷移できます。メモが新規登録されると、一覧表示され、編集ボタンと削除ボタンから各メモに対して操作できます。
+
 
 [newSingle.vue](https://github.com/code-polaris044/mavs-task/blob/main/frontend/src/pages/newSingle.vue)
 
+メモ新規登録画面です。
+メモタイトルからタイトルをご入力できます。「ご入力ください。」欄にはメモの詳細をご入力できます。両方誤入力していただかないと保存ボタンが押下できない設計になっております。
+
+保存ボタンを押下すると、メモタイトルと内容が保存され、メモ一覧画面に遷移します。一覧へボタンを押下するとメモ一覧画面に遷移します。
+
 
 [single.vue](https://github.com/code-polaris044/mavs-task/blob/main/frontend/src/pages/single.vue)
+
+メモ新規登録画面と同様の仕様です。
 
 
 ## はじめに
