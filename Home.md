@@ -11,6 +11,7 @@
 
 [signin.vue](https://github.com/code-polaris044/mavs-task/blob/main/frontend/src/pages/signin.vue)
 
+ログイン画面です。
 ユーザー登録画面で登録したメールアドレスとパスワードをご入力いただくと、メモ一覧ページに遷移します。
 
 
