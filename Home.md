@@ -18,6 +18,7 @@
 [gallery.vue](https://github.com/code-polaris044/mavs-task/blob/main/frontend/src/pages/gallery.vue)
 
 メモ一覧の画面です。(未実装)
+
 メモ追加ボタンから、メモ新規登録画面に遷移できます。メモが新規登録されると、一覧表示され、編集ボタンと削除ボタンから各メモに対して操作できます。
 
 
